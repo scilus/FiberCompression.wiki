@@ -7,7 +7,7 @@
 
    **-c, --compress** : (required) Flag to compress
 
-     -- OR --
+   -- OR --
 
    **-d, --decompress** : (required) Flag to decompress
 
