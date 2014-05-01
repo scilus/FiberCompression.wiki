@@ -6,8 +6,11 @@
 **Where:**
 
    -c, --compress 
+
       (required) Flag to compress
+
      -- OR --
+
    -d, --decompress
       (required) Flag to decompress
 
