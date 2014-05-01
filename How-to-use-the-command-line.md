@@ -13,11 +13,12 @@
 
    **-e <float>** : Maximum error in mm (default 0.5)
 
+   **-h,  --help** : Displays usage information and exits.
+
+
 
    **-c, --compress** : (required) Flag to compress
 
    -- OR --
 
    **-d, --decompress** : (required) Flag to decompress
-
-   **-h,  --help** : Displays usage information and exits.
