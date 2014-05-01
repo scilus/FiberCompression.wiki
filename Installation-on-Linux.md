@@ -1,7 +1,7 @@
 **Tools and Dependencies**
 ***
-* **CMake** 
-You can download the binaries at : http://www.cmake.org/cmake/resources/software.html
+* **CMake** \\
+You can download the binaries of [CMake](http://www.cmake.org/cmake/resources/software.html)
 * **Qt 4.8** 
 You can download the binairies for your platform at : http://qt-project.org/downloads.  Make sure to get the 4.8 version! If you want to compile in x64 you need to build it yourself by following instructions.
 * **FFTW** 
