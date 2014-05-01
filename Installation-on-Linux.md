@@ -1,12 +1,16 @@
 ## **Tools and Dependencies**
 ### **CMake**
 
-Download [CMake](http://www.cmake.org/cmake/resources/software.html).
+Download and install [CMake](http://www.cmake.org/cmake/resources/software.html).
 
-* **Qt 4.8** 
-You can download the binairies for your platform at : http://qt-project.org/downloads.  Make sure to get the 4.8 version! If you want to compile in x64 you need to build it yourself by following instructions.
-* **FFTW** 
-You can download the source at : http://www.fftw.org/download.html and compiled it this way : http://www.fftw.org/fftw3_doc/Installation-on-Unix.html#Installation-on-Unix
+
+### **Qt 4.8** 
+
+Download [Qt4.8](download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.tar.gz) Linux binairies. If you want to compile in x64 you need to build it yourself.
+
+
+### **FFTW** 
+Download [FFTW3.3.4](http://www.fftw.org/download.html) source and compiled it this way : [Installation on Linux](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html#Installation-on-Unix)
 
 
 **Building on Linux**
