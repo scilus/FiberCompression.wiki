@@ -5,14 +5,11 @@
 
 **Where:**
 
-   -c, --compress 
-
-   (required) Flag to compress
+   **-c, --compress** : (required) Flag to compress
 
      -- OR --
 
-   -d, --decompress
-      (required) Flag to decompress
+   **-d, --decompress** : (required) Flag to decompress
 
    -h,  --help
       Displays usage information and exits.
