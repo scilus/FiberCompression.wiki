@@ -6,5 +6,4 @@
 **Where:**
 
      -c, --compress 
-
-           (required) Flag to compress
+         (required) Flag to compress
