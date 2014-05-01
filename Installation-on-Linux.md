@@ -1,6 +1,6 @@
-**Tools and Dependencies**
+# **Tools and Dependencies**
 ***
-* **CMake**
+## **CMake**
 
 Download [CMake](http://www.cmake.org/cmake/resources/software.html).
 
