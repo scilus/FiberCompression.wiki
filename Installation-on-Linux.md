@@ -31,17 +31,17 @@ Download [FFTW3.3.4](http://www.fftw.org/download.html) source and compiled it t
 
 3. Configure with CMake :
 
-`ccmake ..`
+    `ccmake ..`
 
-Press 'c' to configure
+    Press 'c' to configure
 
-Press 'c' again for further configuration
+    Press 'c' again for further configuration
 
-Press 'g' to generate the build system including the Makefiles
+    Press 'g' to generate the build system including the Makefiles
 
 4. Create executable :
 
-`make`
+    `make`
 
 5. Two executables are created : fibercompression (commandline) and fibercompression_gui (interface)
 
