@@ -3,8 +3,6 @@
      fibercompression [-h] [--version] input output [-f] [-e <float>]  {-c|-d}
 
 
-
-
 **Where:**
 
    **input <string>** : (required)  Input file path (supported formats are .tck, .trk and .zfib)
