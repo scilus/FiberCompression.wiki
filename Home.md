@@ -1,3 +1,3 @@
-Welcome to the FiberCompression wiki!
+## Welcome to the FiberCompression wiki!
 
-Installation instructions are avaiable in Pages
+**Installation instructions** are available [here](https://github.com/cpresseau/FiberCompression/wiki/_pages)
