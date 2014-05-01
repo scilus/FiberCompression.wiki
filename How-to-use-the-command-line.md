@@ -27,7 +27,7 @@
 
 
 
-**EXAMPLE OF USE:**
+#Example of use:
 
 **Compression :**
 
