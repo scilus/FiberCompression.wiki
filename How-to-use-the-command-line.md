@@ -25,9 +25,11 @@
 
 
 **EXAMPLE OF USE:**
+
 **Compression : **
      fibercompression fibers.tck fibers.zfib -e 0.1 -f -c
      fibercompression fibers.tck fibers_comp.tck -e 0.1 -f -c
+
 
 ** Decompression : **
      fibercompression fibers.zfib fibers_decomp.tck -d
