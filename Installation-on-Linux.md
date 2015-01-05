@@ -6,11 +6,11 @@ Download and install [CMake](http://www.cmake.org/cmake/resources/software.html)
 
 ### **Qt 4.8** 
 
-Download [Qt4.8](download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.tar.gz) Linux binairies. If you want to compile in x64 you need to build it yourself.
+Download the [Qt4.8](http://download.qt.io/archive/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.tar.gz) source. You will need to compile it.
 
 
 ### **FFTW** 
-Download [FFTW3.3.4](http://www.fftw.org/download.html) source and compiled it this way : [Installation on Linux](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html#Installation-on-Unix)
+Download [FFTW3.3.4](http://www.fftw.org/download.html) source and compile it this way : [Installation on Linux](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html#Installation-on-Unix)
 
 
 
