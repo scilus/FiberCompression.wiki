@@ -1,17 +1,18 @@
 ## **Tools and Dependencies**
 ### **CMake**
 
-Download and install [CMake](http://www.cmake.org/cmake/resources/software.html).
+Download and install [CMake](http://www.cmake.org/cmake/resources/software.html). The recommended version is currently 2.8.
 
 
 ### **Qt 4.8** 
 
-Download [Qt4.8](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6.dmg) OSX binairies and [debug](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-debug-libs.dmg) librairies.
+Download [Qt4.8](http://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg) OSX binairies and [debug](http://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1-debug-libs.dmg) librairies.
 
 
 ### **FFTW** 
-Download [FFTW3.3.4](http://www.fftw.org/download.html) source and compiled it this way : [Installation on Linux](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html#Installation-on-Unix)
+FFTW can be installed by using [Macports](https://www.macports.org/). Once Macports is installed, you can install the needed version of FFTW (version 3.3.4) by calling:
 
+    sudo port install fftw @3.3.4
 
 
 
