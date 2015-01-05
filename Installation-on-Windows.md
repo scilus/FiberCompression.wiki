@@ -6,7 +6,7 @@ Download and install [CMake](http://www.cmake.org/cmake/resources/software.html)
 
 ### **Qt 4.8** 
 
-Download [Qt4.8](http://qt-project.org/downloads) Windows binairies that corresponds to your Visual Studio Installation (VS 2008 or VS 2010). Install [Visual Studio Add-In](http://download.qt-project.org/official_releases/vsaddin/qt-vs-addin-1.1.11-opensource.exe).
+Download [Qt4.8](http://download.qt.io/archive/qt/4.8/4.8.6/) Windows binaries that correspond to your Visual Studio Installation (VS 2008 or VS 2010). If you have VS 2012, use the version for VS 2010. Install [Visual Studio Add-In](http://download.qt-project.org/official_releases/vsaddin/qt-vs-addin-1.1.11-opensource.exe).
 
 
 ### **FFTW** 
