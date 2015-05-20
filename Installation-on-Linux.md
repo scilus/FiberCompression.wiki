@@ -6,7 +6,11 @@ Download and install [CMake](http://www.cmake.org/cmake/resources/software.html)
 
 ### **Qt 4.8** 
 
-Download the [Qt4.8](http://download.qt.io/archive/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.tar.gz) source. You will need to compile it.
+In a command line: 
+
+```
+  sudo apt-get install libqt4-dev
+```
 
 
 ### **FFTW** 
