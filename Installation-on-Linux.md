@@ -12,12 +12,21 @@ In a command line:
   sudo apt-get install libqt4-dev
 ```
 
-
 ### **FFTW** 
-Download [FFTW3.3.4](http://www.fftw.org/download.html) source and compile it this way : [Installation on Linux](http://www.fftw.org/fftw3_doc/Installation-on-Unix.html#Installation-on-Unix)
 
+Install FFTW3.3 using the following command:
 
+```
+  sudo apt-get install libfftw3-3 libfftw3-dev
+```
 
+### **zlib**
+
+Install zlib using the following command:
+
+```
+  sudo apt-get install zlibc zlib1g-dev
+```
 
 ## **Building on Linux**
 
